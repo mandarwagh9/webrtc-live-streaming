@@ -99,7 +99,7 @@ Forwarding                    https://abcd1234.ngrok.io -> http://localhost:3000
 ---
 
 ### **License:**
-This project is licensed under the [MIT License](LICENSE).
+This project is licensed under the MIT License.
 
 ---
 
